@@ -11,3 +11,7 @@
 publisher.jar
 FHIR-cmi.xml
 FHIR-crmi.xml
+
+# IG Publisher scripts are not kept in the repository
+/_*.bat
+/_*.sh

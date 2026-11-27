@@ -77,7 +77,7 @@ dependencies:
     version: 7.5.0
   hl7.fhir.uv.extensions.r4: 
     id: ext
-    version: 5.4.0
+    version: 5.4.1
 
 parameters:
   excludettl: true
